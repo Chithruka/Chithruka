@@ -733,10 +733,12 @@ body>.container:has(#home-page.active),body>.container:has(#detail-page.active){
     font-size: 108px;
     font-style: normal;
     font-weight: 900;
+    font-variation-settings: "wght" 900;
     left: -12px;
     line-height: .8;
     position: absolute;
-    -webkit-text-stroke: 3.5px #595959;
+    -webkit-text-stroke: 5.5px #595959;
+    paint-order: stroke fill;
     pointer-events: none;
     text-shadow: none;
     z-index: 10;
@@ -1179,7 +1181,7 @@ body>.container:has(#home-page.active),body>.container:has(#detail-page.active){
 
     .top10-row{padding:6px 4% 40px !important;}
     .top-10-card, .top10-item{min-width:185px;width:185px;margin-left:18px;}
-    .rank-number, .top10-num{font-size:134px;left:-16px;bottom:-10px;-webkit-text-stroke:4px #595959;color:#141414;}
+    .rank-number, .top10-num{font-size:134px;left:-16px;bottom:-10px;-webkit-text-stroke:7px #595959;paint-order:stroke fill;color:#141414;}
     .top-poster, .top10-poster{width:100%;}
 
     /* Cast & Characters Desktop (2 columns) */
@@ -1368,7 +1370,7 @@ body>.container:has(#home-page.active),body>.container:has(#detail-page.active){
     .poster-row,.row-scroll,.genre-row{padding:8px 14px 12px;gap:10px;}
     .top10-row{padding:6px 14px 28px!important;gap:12px;}
     .top-10-card,.top10-item{min-width:156px;width:156px;margin-left:6px;}
-    .rank-number,.top10-num{font-size:94px;left:-10px;-webkit-text-stroke:3px #595959;}
+    .rank-number,.top10-num{font-size:94px;left:-10px;-webkit-text-stroke:5px #595959;paint-order:stroke fill;}
     .cw-card{width:184px;}
     .cw-thumb{width:184px;height:104px;}
     .media-status-badge{font-size:.54rem;padding:3px 6px;}
@@ -2194,7 +2196,7 @@ async function loadHome(){
         <div class="flex items-center justify-between flex-wrap gap-3">
           <h2 class="flex items-center text-white font-bold md:text-2xl section-title text-xl" id="top10-header-title">
             <span class="top10-logo-en" style="display:flex;align-items:center">
-              <span style="font-family:'Netflix Sans',Montserrat,sans-serif;font-weight:900;font-size:1.5em;letter-spacing:1px;color:transparent;-webkit-text-stroke:1.5px #e5e7eb">TOP10</span>
+              <span style="font-family:'Netflix Sans',Montserrat,sans-serif;font-weight:900;font-variation-settings:'wght' 900;font-size:1.5em;letter-spacing:1px;color:#141414;-webkit-text-stroke:3px #e5e7eb;paint-order:stroke fill">TOP10</span>
               <span style="margin-left:14px;letter-spacing:.15em;font-size:.65em;line-height:1.25;color:#e5e7eb;font-weight:700">CONTENT<br>TODAY</span>
             </span>
             <span class="top10-logo-si" style="display:none;align-items:center">
