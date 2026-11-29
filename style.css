@@ -318,10 +318,13 @@ body.nf-home .top-10-card .rank-number {
   margin-right: -14px;
   z-index: 1;
   font-size: 132px !important;
+  font-style: normal;
   font-weight: 900 !important;
+  font-variation-settings: "wght" 900;
   line-height: 0.82 !important;
   color: #141414 !important;
-  -webkit-text-stroke: 3.5px #595959 !important;
+  -webkit-text-stroke: 5.5px #595959 !important;
+  paint-order: stroke fill;
   text-shadow: none !important;
   letter-spacing: -8px;
   user-select: none;
@@ -331,7 +334,7 @@ body.nf-home .top-10-card .rank-number {
   body.nf-home .top-10-card .rank-number {
     width: 96px;
     font-size: 170px !important;
-    -webkit-text-stroke: 4px #595959 !important;
+    -webkit-text-stroke: 7px #595959 !important;
     margin-right: -18px;
   }
 }
@@ -1827,7 +1830,7 @@ body.nf-home footer.netflix-footer-section {
   body.nf-home .top-10-card .rank-number {
     width: 64px;
     font-size: 114px !important;
-    -webkit-text-stroke: 3px #595959 !important;
+    -webkit-text-stroke: 5px #595959 !important;
     margin-right: -12px;
   }
   body.nf-home .top-10-card .top-poster {
