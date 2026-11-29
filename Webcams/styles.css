@@ -4,33 +4,17 @@
 
 @font-face {
     font-family: "Netflix Sans";
-    font-weight: 300;
+    font-weight: 100 900;
+    font-style: normal;
     font-display: swap;
-    src: url("https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Lt.woff2") format("woff2");
+    src: url("../Attachments/netflix-sans-core-variable-full.woff2") format("woff2");
 }
 @font-face {
     font-family: "Netflix Sans";
-    font-weight: 400;
+    font-weight: 100 900;
+    font-style: italic;
     font-display: swap;
-    src: url("https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Rg.woff2") format("woff2");
-}
-@font-face {
-    font-family: "Netflix Sans";
-    font-weight: 500;
-    font-display: swap;
-    src: url("https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Md.woff2") format("woff2");
-}
-@font-face {
-    font-family: "Netflix Sans";
-    font-weight: 700;
-    font-display: swap;
-    src: url("https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Bd.woff2") format("woff2");
-}
-@font-face {
-    font-family: "Netflix Sans";
-    font-weight: 900;
-    font-display: swap;
-    src: url("https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Blk.woff2") format("woff2");
+    src: url("../Attachments/NetflixSansVF_W_WdthWghtItal.woff2") format("woff2");
 }
 
 :root {
