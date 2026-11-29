@@ -837,10 +837,10 @@ body.nf-home #continue-watching-container .cw-nf-card:hover {
   height: 12px;
 }
 .cw-nf-card.has-top10-badge .cw-nf-remove-btn {
-  right: 32px;
+  right: 40px;
 }
 .cw-nf-card.cw-nf-featured.has-top10-badge .cw-nf-remove-btn {
-  right: 34px;
+  right: 42px;
 }
 .cw-nf-card .cw-nf-remove-btn:hover {
   background: var(--nf-red);
@@ -2067,7 +2067,7 @@ img.result-poster[src=""] {
 .top10-corner-badge {
   position: absolute;
   top: 0;
-  right: 0;
+  right: 8px;
   z-index: 12;
   width: 16%;
   min-width: 20px;
@@ -2083,7 +2083,7 @@ img.result-poster[src=""] {
   max-width: 26px;
 }
 .nf-tile-card.has-top10-badge .nf-tile-rating-chip {
-  right: 34px;
+  right: 42px;
 }
 .cw-nf-thumb .top10-corner-badge {
   width: 24px;
@@ -2100,22 +2100,22 @@ img.result-poster[src=""] {
 }
 body.nf-home .top-10-card > .top10-corner-badge {
   top: 3px;
-  right: 0;
+  right: 8px;
   z-index: 5;
   width: 22px;
   min-width: 22px;
   max-width: 22px;
-  border-top-right-radius: 4px;
 }
 @media (max-width: 767px) {
   body.nf-home .top-10-card > .top10-corner-badge {
     top: 2px;
+    right: 6px;
     width: 18px;
     min-width: 18px;
     max-width: 18px;
   }
   .scroll-card:not(.nf-tile-card).has-top10-badge .poster-wrapper .wl-add-btn,
   .grid-card.has-top10-badge .poster-wrapper .wl-add-btn {
-    right: 32px;
+    right: 40px;
   }
 }
